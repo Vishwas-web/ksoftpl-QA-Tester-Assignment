@@ -26,7 +26,7 @@ Manual testing was performed to validate the major application workflows, includ
 
 Test cases cover positive and negative scenarios, invalid and missing inputs, boundary conditions, cart operations and order completion.
 
-**Deliverable: ksoftpl Tasks - Test Cases/Bug Sheet**
+**Deliverable: CaseBugsSQL/ksoftpl Tasks - Test Cases/Bug Sheet**
 
 The Excel workbook includes the following information:
 
@@ -102,7 +102,7 @@ The following requirements are covered:
 4. Find orders containing more than one order item.
 5. Identify orders with a total amount greater than ₹5,000.
 
-**Deliverable:** ksoftpl Sql Tasks
+**Deliverable:** CaseBugsSQL/ksoftpl Sql Tasks
 
 The queries use SELECT, WHERE, JOIN, LEFT JOIN, GROUP BY, HAVING and aggregate functions.
 
@@ -116,7 +116,7 @@ Bug reporting was documented in the same Excel workbook used for manual test cas
 
 The bug reports document the identified application issues with relevant details and supporting information.
 
-**Deliverable:** ksoftpl Tasks - Test Cases/Bug Sheet
+**Deliverable:** CaseBugsSQL/ksoftpl Tasks - Test Cases/Bug Sheet
 
 ---
 
